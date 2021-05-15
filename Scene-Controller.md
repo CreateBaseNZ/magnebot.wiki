@@ -4,4 +4,5 @@ UnityInstance.send("SceneController", "MyFunction", MyInput);
 ```
 ### Functions
 **LoadScene(string sceneName)**: This will load a new scene
+
 **ResetScene()**: This reset the existing scene
