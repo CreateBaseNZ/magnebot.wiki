@@ -1,4 +1,4 @@
-The scene controller object modifies the state of the game using the game object **GameController**
+The scene controller object modifies the state of the game using the game object **SceneController**
 ```
 UnityInstance.send("SceneController", "MyFunction", MyInput);
 ```
