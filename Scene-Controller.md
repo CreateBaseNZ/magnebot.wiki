@@ -9,7 +9,7 @@ UnityInstance.send("SceneController", "MyFunction", MyInput);
 
 ### Scene Names
 Scene names can be loaded using the following naming convention: _type_name_ID_
-| Projects | Challenges | Training |
+| Project | Challenge | Training |
 | ------|-------|------------| 
 | Industrial_0| | Arm_0|
 | || Arm_1|
