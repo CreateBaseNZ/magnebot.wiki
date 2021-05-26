@@ -1,6 +1,6 @@
 To set actuator data of the robotic arm, use the following code
 ```
-UnityInstance.send("RoboticArm", "SetActuators", actuatorData);
+UnityInstance.send("Arm", "SetActuators", actuatorData);
 ```
 where **actuatorData** is a JSON string formatted in the following way
 
