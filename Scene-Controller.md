@@ -12,9 +12,4 @@ Scene names can be loaded using the following naming convention: _type_name_ID_
 | Project | Challenge | Training |
 | ------|-------|------------| 
 | Industrial_0| | Arm_0|
-| || Arm_1|
-| || Arm_2|
-| || Arm_3|
-| || Arm_4|
-| || Arm_5|
-| || Arm_6|
+| Industrial_1|| Arm_1|
